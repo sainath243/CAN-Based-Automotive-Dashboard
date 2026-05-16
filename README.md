@@ -1,5 +1,4 @@
 # CAN-Based-Automotive-Dashboard
-# CAN-Based Automotive Dashboard
 
 ## Overview
 
